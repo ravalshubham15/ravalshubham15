@@ -1,41 +1,124 @@
-# Hi, I'm Shubham Raval 👋
+ <div align="center">
 
-🎓 **Computer Engineering Student** | 💻 **Aspiring Cyber Security Professional**
+# SHUBHAM RAVAL
 
-I’m a Computer Engineering student passionate about **Cyber Security, Web Development, and Software Engineering**. I enjoy building practical projects and continuously improving my technical skills.
+### INFORMATION TECHNOLOGY ENGINEERING STUDENT
 
-## 🚀 What I'm Working On
+**Python Developer · Django Developer · Web Development**
 
-* 🔐 Exploring **Cyber Security** and security fundamentals
-* 🌐 Building web applications using **Python & Django**
-* 💻 Strengthening my programming and problem-solving skills
-* 📚 Learning new technologies through hands-on projects
+Building practical applications and learning through real-world projects.
 
-## 🛠️ Tech Stack
+<br>
 
-**Languages:**
-Python • JavaScript • HTML • CSS • SQL
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
-**Frameworks & Technologies:**
-Django • SQLite
-
-**Tools:**
-Git • GitHub • VS Code
-
-## 📌 Featured Project
-
-### 🛍️ SR Clothing — Django E-commerce Website
-
-A men's fashion e-commerce platform developed using **Django, SQLite, HTML, CSS and JavaScript**, featuring products, cart, wishlist, orders, reviews and payment integration.
-
-## 🎯 Career Goal
-
-To build a strong career in **Cyber Security** and become a skilled security professional while continuing to grow as a software developer.
-
-## 📫 Connect With Me
-
-* 💻 GitHub: [@ravalshubham15](https://github.com/ravalshubham15)
+</div>
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+## ABOUT ME
+
+I am an Information Technology Engineering student passionate about software development and web technologies.
+
+I enjoy building web applications, exploring new technologies, and turning ideas into practical solutions.
+
+- 🎓 B.E. in Information Technology 
+- 💻 Interested in Python and Web Development
+- 🚀 Focused on building practical projects
+- 📚 Always learning and improving my development skills
+
+---
+
+## TECH STACK
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js" />
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=html,css" />
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=django,sqlite" />
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+---
+
+## FEATURED PROJECTS
+
+### 01. MAHAKALI CRM
+
+**Business Management System**
+
+A business management web application developed for MAHAKALI GRINDING WORKS.
+
+**Key Features**
+- Customer and Order Management
+- Payment and Outstanding Tracking
+- Invoice Generation
+- Expense and Stock Management
+- Business Reports
+
+**Built With:** Python · Django · SQLite · HTML · CSS · JavaScript
+
+[VIEW PROJECT →](https://github.com/ravalshubham15/MAHAKALI_CRM)
+
+---
+
+### 02. SR CLOTHING
+
+**Men's Fashion E-Commerce Website**
+
+An e-commerce web application focused on providing a smooth online shopping experience.
+
+**Key Features**
+- Product Listings and Categories
+- Shopping Cart and Wishlist
+- Checkout System
+- Order Management
+- Product Reviews
+- Demo Online Payment and Cash on Delivery
+
+**Built With:** Python · Django · SQLite · HTML · CSS · JavaScript
+
+*Project Status: In Development*
+
+---
+
+## CURRENT FOCUS
+
+- Python Programming
+- Django Web Development
+- Database Management
+- Frontend Development
+- Problem Solving
+
+---
+
+<div align="center">
+
+## LET'S CONNECT
+
+<a href="https://github.com/ravalshubham15">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="(https://www.linkedin.com/feed/)">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br><br>
+
+**SHUBHAM RAVAL**
+
+*Learn · Build · Improve*
+
+</div>
